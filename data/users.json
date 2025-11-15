@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "nome": "Maria Silva",
+    "email": "maria@exemplo.com",
+    "funcao": "Administrador",
+    "status": "Ativo"
+  }
+]
